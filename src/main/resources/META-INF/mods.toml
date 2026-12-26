@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="ton618"
+version="1.0.0"
+displayName="TON 618"
+logoFile="logo.png"
+description='''
+Ships to Mars and Venus... and one creative-mode item you should never use.
+'''
+
+[[dependencies.ton618]]
+modId="forge"
+mandatory=true
+versionRange="[52,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ton618]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
